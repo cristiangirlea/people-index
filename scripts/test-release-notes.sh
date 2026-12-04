@@ -17,6 +17,8 @@ printf '## [0.1.0]\n\n### Added\n\n- feature\n' > CHANGELOG.md
 check $'### Added\n\n- feature'
 printf '## [0.0.9]\n- old\n\n## [0.1.0]\n- last' > CHANGELOG.md
 check '- last'
+printf '## [0.1.0] - 2026-10-28\n\n- oldest\n\n[0.1.0]: https://example.invalid/v0.1.0\n' > CHANGELOG.md
+check '- oldest'
 printf '## [0.0.9]\n- old\n' > CHANGELOG.md
 if bash "$script" v0.1.0 >/dev/null 2>&1; then echo 'missing section accepted' >&2; exit 1; fi
 printf '## [0.1.0]\n\n## [0.0.9]\n- old\n' > CHANGELOG.md

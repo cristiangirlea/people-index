@@ -81,3 +81,10 @@ run's index is deleted). `make check` runs the list above (cargo-deny when insta
   it, a new finding is one review entry and one more commit for all of it.
 - Never push to `main`, never force-push; merges go through the pull request once CI and the
   review pass.
+- **Changelog and releases.** `CHANGELOG.md` follows Keep a Changelog. A change users get has its
+  line under `## [Unreleased]`, added in one Markdown-only changelog PR after the code PRs merge
+  (one per batch; CI-, test- and internal-docs-only changes skip it). A release, only when a
+  maintainer asks, is a prep PR that moves those lines under `## [X.Y.Z] - YYYY-MM-DD`, leaves
+  Unreleased empty, updates the compare links and every place naming the version, and says "Part
+  of #N", never a closing keyword; after it merges with CI green, a maintainer tags `vX.Y.Z` on that
+  merge commit and the GitHub release notes are that section.

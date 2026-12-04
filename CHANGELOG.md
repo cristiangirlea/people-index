@@ -114,3 +114,8 @@ project follows the compatibility policy in [docs/INTEGRATING.md](docs/INTEGRATI
 - A release workflow: linux/amd64 and linux/arm64 images, Trivy scan, SBOM and provenance,
   cosign keyless signing.
 - An integration guide with a compatibility policy, a contributing guide and the MIT license.
+
+[Unreleased]: https://github.com/cristiangirlea/people-index/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/cristiangirlea/people-index/compare/v0.2.0...v0.2.1
+[0.2.0]: https://github.com/cristiangirlea/people-index/compare/v0.1.0...v0.2.0
+[0.1.0]: https://github.com/cristiangirlea/people-index/releases/tag/v0.1.0

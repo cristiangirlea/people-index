@@ -4,7 +4,11 @@ name: ci
 
 on:
   pull_request:
+    # docs/OPERATIONS.md is read by a test, so it still runs CI.
+    paths: ['**', '!*.md', '!docs/**.md', 'docs/OPERATIONS.md']
   push:
+    # docs/OPERATIONS.md is read by a test, so it still runs CI.
+    paths: ['**', '!*.md', '!docs/**.md', 'docs/OPERATIONS.md']
     branches: [main]
   workflow_dispatch:
   schedule:

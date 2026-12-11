@@ -152,7 +152,7 @@ jobs:
       # cosign v3 signs in the Sigstore bundle format, stored as an OCI referrer. Releases up to
       # 0.2.0 were signed with v2.6.0; docs/OPERATIONS.md (Releasing) says which cosign versions
       # verify which releases.
-      - uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           cosign-release: v3.1.4
       - name: Sign digest, verify it and add version tag
@@ -204,7 +204,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+      - uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           cosign-release: v3.1.4
       - name: Verify the pinned image's signature
